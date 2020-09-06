@@ -1,3 +1,4 @@
+```batch
 C:\talend\TOS_DI-Win32-20200219_1130-V7.3.1\workspace\SANGBOX>tree
 フォルダー パスの一覧:  ボリューム 系统
 ボリューム シリアル番号は 0000-6B3E です
@@ -657,3 +658,4 @@ C:.
 │      │
 │      └─UserDefined
 └─temp
+```
